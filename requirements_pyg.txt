@@ -1,0 +1,32 @@
+# PyTorch Geometric Implementation Requirements
+# Install these in addition to the base requirements.txt
+
+# Core dependencies (if not already installed)
+torch>=2.0.0
+numpy>=1.23.5
+
+# PyTorch Geometric
+torch-geometric>=2.3.0
+torch-scatter>=2.1.0
+torch-sparse>=0.6.0
+
+# For PDB parsing (if not in base requirements)
+prody>=2.4.1
+biopython>=1.79
+
+# For visualization and tutorials
+matplotlib>=3.5.0
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Optional: For faster data loading
+h5py>=3.7.0
+
+# Install PyTorch Geometric with pip:
+# pip install torch-geometric
+#
+# Or with conda:
+# conda install pytorch-geometric -c pyg
+#
+# For detailed installation instructions, see:
+# https://pytorch-geometric.readthedocs.io/en/latest/install/installation.html
